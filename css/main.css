@@ -1,0 +1,8 @@
+body{
+    background-color: azure;
+}
+
+.invalid{
+    border: 2px red solid;
+    background-color: rgb(255, 109, 109);
+}
