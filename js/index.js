@@ -207,3 +207,44 @@ newQuoteBtn.addEventListener("click",function(){
 //////////////////////////////////////////////////////////////////////////////////
 
 ////////////////////////////////////////////////////////////////////////////
+//..................................................................................
+//bonus 1:
+const x="5";
+const stu={
+    name:"ahmed",
+    age:null,
+    course:["c++","py"],
+    grade:"a+",
+    sayhi(){
+        console.log("hi",stu.name)
+    },
+    name:"omar",
+    gender:"male",
+    x:x,
+    address:{
+        city:"cairo",
+        cont:"egypt",
+    }
+}
+console.log(stu.name);
+console.log(stu.x);
+stu.sayhi();
+
+// when u write the key "name" again the second value will override the first one
+//(there is no problem with x it will take the value of the "x" outside the object)
+// the function sayhi() we can write this.name instead of stu.name cuz if the object name changed we have to thange it inside the function too.
+
+//...................................................
+// bonus 2 
+function sum(...nums)
+{
+    var total=0;
+    for (var index = 0; index < nums.length; index++) {
+        total += nums[index];     
+    }
+    return total;
+}
+
+console.log(sum(1,5,5,8));
+console.log(sum(1,5,5));
+console.log(sum(1,5));
